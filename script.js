@@ -2,6 +2,7 @@ let body = document.body;
 let audio = new Audio();
 
 body.addEventListener('keydown', function (dets) {
+    if (dets.repeat) return;
     let key = dets.key.toLowerCase();
     let pressedKey = document.querySelector(`[data-key="${key}"]`);
     if (key === 'a' || key === 'h') {
